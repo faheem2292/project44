@@ -37,7 +37,7 @@ const SportsPage = () => {
       {/* Extra Image + Text Section */}
       <section className="flex flex-col md:flex-row items-center justify-center px-8 py-16 gap-10 bg-white text-gray-900">
         <img
-          src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1"
+          src="www.avif"
           alt="Training"
           className="w-full md:w-1/2 rounded-lg shadow"
         />
